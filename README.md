@@ -3,6 +3,7 @@
 A simple and responsive To-Do List web application built using HTML, CSS, and JavaScript.
 The app allows users to add tasks, mark tasks as completed, delete tasks, and automatically save tasks in the browser using Local Storage.
 </br>
+</br>
 🚀 Features
 </br>
 ➕ Add new tasks
@@ -23,6 +24,7 @@ The app allows users to add tasks, mark tasks as completed, delete tasks, and au
 </br>
 🛠️ Technologies Used
 </br>
+</br>
 HTML5 – Structure of the application
 </br>
 CSS3 – Styling and layout
@@ -32,16 +34,28 @@ JavaScript – Task management and functionality
 Local Storage API – Persistent task storage
 </br>
 📂 Project Structure
+</br>
 To-Do-List/
+</br>
 │
+</br>
 ├── index.html
+</br>
 ├── style.css
+</br>
 ├── script.js
+</br>
 │
+</br>
 └── image/
+</br>
     ├── checklist.png
+    </br>
     ├── undone.png
+    </br>
     └── done.png
+    </br>
+    </br>
 ⚙️ How It Works
 1. Add a Task
 
