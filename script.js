@@ -11,7 +11,7 @@ btn.addEventListener("click", () => {
         task.appendChild(listEle);
 
         let spanEle = document.createElement("span");
-        spanEle.textContent = "\u00d7"
+        spanEle.textContent = "\u00d7" 
         listEle.appendChild(spanEle);
     }
     input.value = "";
