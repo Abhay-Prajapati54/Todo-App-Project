@@ -8,7 +8,7 @@ btn.addEventListener("click", () => {
     } else {
         let listEle = document.createElement("li");
         listEle.textContent = input.value
-        task.appendChild(listEle);
+        task.appendChild(listEle); 
 
         let spanEle = document.createElement("span");
         spanEle.textContent = "\u00d7" 
